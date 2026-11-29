@@ -11,6 +11,8 @@ Find what could materially increase this product's value. Challenge assumptions 
 
 **Start with strategy.** Investigate the product, measure its baseline, and deliver the complete strategy for review. Preserve production code until the baseline, scoring methodology, and execution plan have been reviewed and the user has authorized implementation. When resuming an approved climb, confirm the reviewed versions, current revision, authorized scope, and stopping conditions.
 
+**T3 Code.** When the session identifies T3 Code, read [T3 Babysitter](references/t3-babysitter.md) at kickoff or resume. With the user's thread-launch authorization, immediately start or reuse one separate Babysitter thread to check this orchestrator's progress, including its subagent work. Outside T3 Code, skip this step.
+
 ## Strategy
 
 1. **Investigate.** Pin the product scope and source revision, including relevant uncommitted changes when part of the requested state. Inventory the entire in-scope codebase. Follow core user and operator workflows through entry points, data flows, integrations, and deployment. Exercise representative paths where possible. Read [strategy and deliverables](references/strategy.md) for coverage, target states, and roadmap requirements. Finish this step when each material component and journey has cited evidence or a specific coverage gap.

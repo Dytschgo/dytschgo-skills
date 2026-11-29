@@ -4,6 +4,8 @@ Use this protocol to design the strategy and to run a climb after the user has a
 
 For each mandatory guardrail, name the protected journey or contract, the check, the pass threshold, and the response to failure. Cover core capabilities, data integrity, safety limits, and other product-specific commitments. An inconclusive critical check keeps the candidate unaccepted.
 
+Keep a compact run record across cycles. Record the baseline and scoring versions, current candidate and revision, open evidence gaps, active assignments, last decision, remaining budget, and next checkpoint. On resume, reconcile that record with the actual revision and worker state before accepting old evidence or assigning more work.
+
 1. **Measure.** Pin the current state and run the relevant baseline and guardrail checks. Establish the comparator before changing the candidate's code. A missing critical measurement becomes the next evidence task.
 2. **Select.** Choose the highest-value ready candidate whose prerequisites and risk limits are satisfied. Write a falsifiable hypothesis, meaningful change threshold, failure conditions, expected score delta, and rollback path. Decide which observations could disprove it before starting.
 3. **Implement.** Make the smallest coherent change that tests the hypothesis and preserves core contracts. Include a safe rollback or containment path. Changes to exposed data, supported workflows, migrations, integrations, and operational behavior need the checks appropriate to their blast radius.

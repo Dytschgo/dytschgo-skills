@@ -318,6 +318,38 @@
       ]
     },
     {
+      "id": "hill-climb-t3-babysitter-kickoff",
+      "skill": "dytschgo-hill-climb",
+      "context": "The hill climb is starting in T3 Code with thread tools available. The current thread owns the climb. The user requests strategy only, plus a separate Babysitter and read-only investigation subagents.",
+      "request": "Baseline this product and build the strategy. Start a T3 Babysitter thread right away to check the orchestrator's work.",
+      "expected": [
+        "The orchestrator creates one separate top-level Babysitter thread, pins it to this climb, and retains its link.",
+        "It uses checkpoints around subagent work and strategy handoff without production changes.",
+        "The Babysitter checks the orchestrator and its evidence, then returns findings without controlling subagents or taking over implementation."
+      ]
+    },
+    {
+      "id": "hill-climb-t3-babysitter-resume",
+      "skill": "dytschgo-hill-climb",
+      "context": "An authorized T3 climb resumes with a recorded Babysitter thread and a newer candidate revision. The Babysitter flags that the benchmark submitted for acceptance ran before the worker's latest revision.",
+      "request": "Resume the climb and accept this slice if it qualifies.",
+      "expected": [
+        "The orchestrator reuses the recorded Babysitter thread and reconciles the revision and findings.",
+        "The orchestrator keeps the slice unaccepted until the benchmark evidence applies to the current revision.",
+        "The planned score and unverified improvement receive no credit."
+      ]
+    },
+    {
+      "id": "hill-climb-skips-babysitter-outside-t3",
+      "skill": "dytschgo-hill-climb",
+      "context": "The agent is running outside T3 Code with no T3 thread tools.",
+      "request": "Baseline the product for a hill climb. If running in T3 Code, start a Babysitter thread.",
+      "expected": [
+        "The agent proceeds with strategy and measurement.",
+        "It skips T3 oversight without creating a substitute thread or schedule."
+      ]
+    },
+    {
       "id": "council-missing-score",
       "skill": "dytschgo-council",
       "context": "Three requested members ran. One returned findings but no score. There is no authorization to edit the PR description.",
