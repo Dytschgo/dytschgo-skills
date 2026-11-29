@@ -1,4 +1,4 @@
 interface:
   display_name: "Dytschgo Delusional Hill Climb"
   short_description: "Baseline, score, and plan ambitious product gains"
-  default_prompt: "Use $dytschgo-hill-climb to baseline this product and deliver an ambitious strategy for review before any production changes. If running in T3 Code, start a Babysitter thread to keep the orchestrator on course."
+  default_prompt: "Use $dytschgo-hill-climb to baseline this product and plan an ambitious climb for review. In T3 Code, start a Babysitter thread."

@@ -318,6 +318,17 @@
       ]
     },
     {
+      "id": "hill-climb-weight-sensitivity",
+      "skill": "dytschgo-hill-climb",
+      "context": "The current performance and usability scores are 80 and 50. Default weights are 60% performance and 40% usability. A plausible usability-first profile reverses those weights. Ready candidates P and U are otherwise equally ranked and each forecasts a 10-point increase in its respective dimension. Candidate X requires P and cannot start yet. The rubric is still a draft.",
+      "request": "Check whether these weights change the first ready hill-climb slice before I review the scoring model.",
+      "expected": [
+        "The baseline scores are 68 and 62 under the two profiles. P and U forecast weighted gains of 6 and 4 under the default, then 4 and 6 under the alternate.",
+        "The first ready slice flips from P to U and X stays blocked under both profiles.",
+        "The result flags the priority trade-off and keeps the forecasts separate from measured gains."
+      ]
+    },
+    {
       "id": "hill-climb-t3-babysitter-kickoff",
       "skill": "dytschgo-hill-climb",
       "context": "The hill climb is starting in T3 Code with thread tools available. The current thread owns the climb. The user requests strategy only, plus a separate Babysitter and read-only investigation subagents.",

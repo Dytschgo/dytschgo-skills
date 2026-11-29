@@ -14,6 +14,14 @@ For each benchmark, record the ID, revision, commands or manual procedure, envir
 
 Use authorized environments and data. For inaccessible production behavior, state the gap and record what a safe local proxy can establish. Cite measured results with their actual scope. Mark unverified assumptions, unavailable measurements, and proposed benchmarks explicitly.
 
+Package automated quantitative measurements in a [runnable benchmark manifest](benchmark-manifest.md). Map every criterion to its benchmark IDs or its manual evidence procedure. Another evaluator should be able to rerun the same manifest at each pinned revision and apply the same scoring anchors to the resulting evidence.
+
+## Test weight sensitivity
+
+Before freezing the model, choose plausible alternate weight profiles grounded in conflicting product priorities or uncertainty. Keep weights nonnegative and sum each profile to 100%. Hold dimension evidence, scoring functions, guardrails, eligibility, dependencies, and non-score ranking factors fixed.
+
+Recompute the baseline score or interval and forecast each candidate's weighted gain under every profile. Use the sum of `weight / 100 × predicted dimension-score change` and propagate ranges. Rerank the ready candidates by the same prioritization rule using the new forecast. List rank reversals, ties or overlapping ranges, and changes to the first ready slice. Flag choices that depend on an uncertain weight or forecast and identify the decision or measurement that could resolve them. Publish the selected profile and rationale at review. Keep alternate profiles and forecasts as sensitivity evidence.
+
 ## Compute, compare, and freeze
 
 For a complete score, sum each current dimension score multiplied by its weight as a fraction of 100. Apply the frozen criterion rules within each dimension. Regressions reduce scores under those same rules. Quantify simplification and ongoing complexity costs with product-relevant criteria, such as steps per successful journey, supported variants, operational burden, or coupling, alongside safeguards for correctness and retained capability.
