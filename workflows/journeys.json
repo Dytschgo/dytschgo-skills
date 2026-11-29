@@ -25,6 +25,13 @@
       "stop": "Charting does not build the product. Stop when the route is clear unless the map explicitly includes execution."
     },
     {
+      "id": "hill-climb",
+      "slug": "dytschgo-hill-climb",
+      "cat": "DEFINE",
+      "output": "An evidence-based baseline, weighted scorecard, ambitious roadmap, and repeatable improvement protocol.",
+      "stop": "Deliver the strategy for review. Begin production changes only with a reviewed baseline, scoring model, and plan plus authorization to implement."
+    },
+    {
       "id": "plana",
       "name": "Dahlei Plana",
       "slug": "dytschgo-brief",

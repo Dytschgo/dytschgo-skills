@@ -1,6 +1,6 @@
 # Dytschgo Skills
 
-20 reusable workflows for coding agents: plan a feature, build an interface, fix a bug, review a change, or explain the result.
+21 reusable workflows for coding agents: plan a feature, build an interface, fix a bug, review a change, or explain the result.
 
 Install the whole collection or choose the skills you need. They work with agents that support [Agent Skills](https://agentskills.io), including Codex, Claude Code, Cursor, and Gemini CLI.
 
@@ -8,7 +8,7 @@ Install the whole collection or choose the skills you need. They work with agent
 
 You need [Node.js 22.20+](https://nodejs.org/) and a compatible coding agent. Run these commands in your terminal.
 
-**Install all 20 skills:**
+**Install all 21 skills:**
 
 ```sh
 npx skills add Dytschgo/dytschgo-skills --skill '*' -g
@@ -69,6 +69,8 @@ improvement options and decisions I need to make.
 
 Design, Verify Setup and Coordinate include a shared audit guide for substantial reviews. It tracks coverage and challenges important findings. Retro includes a matching report template. These tools do not turn small edits into audits or start an agent team automatically.
 
+For a product-wide hill climb, start with `$dytschgo-hill-climb`. In T3 Code, ask it to start a Babysitter thread to check the orchestrator's progress at milestones.
+
 No application dependency or import is needed. Skills are instructions your agent loads when relevant. They use the tools and permissions your agent already has.
 
 ## How they connect
@@ -96,6 +98,7 @@ All names start with `dytschgo-`.
 | --- | --- | --- |
 | [design](skills/dytschgo-design/SKILL.md) | show me options · mock this up · redesign | UI options, websites, implementation, and visual refinement. |
 | [engineering](skills/dytschgo-engineering/SKILL.md) | build it · clean this up · make it faster | Substantial cleanup, performance, implementation, and stalled work. |
+| [hill-climb](skills/dytschgo-hill-climb/SKILL.md) | design a hill climb · score and improve the whole product | A product-wide baseline, weighted scorecard, ambitious roadmap, and reviewed improvement loop. |
 | [ship](skills/dytschgo-ship/SKILL.md) | ship it | A reviewed, green PR, stopped before merge. |
 | [babysit](skills/dytschgo-babysit/SKILL.md) | babysit this PR · keep it green | Watching one PR through CI and review. |
 | [file-pr](skills/dytschgo-file-pr/SKILL.md) | open a PR · write the PR description | Problem-first PR bodies with before/after and the door. |
