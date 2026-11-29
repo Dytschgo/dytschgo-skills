@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { prepareRoutingTrial } from '../scripts/prepare-routing-trial.mjs';
@@ -7,7 +8,8 @@ import { prepareRoutingTrial } from '../scripts/prepare-routing-trial.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 test('selection trial exposes metadata and raw request without preloading bodies or evaluator expectations', () => {
   const trial = prepareRoutingTrial(root, 'retro-explanation');
-  assert.equal(trial.catalog.length, 20);
+  const { nodes } = JSON.parse(readFileSync(path.join(root, 'workflows/journeys.json'), 'utf8'));
+  assert.deepEqual(trial.catalog.map(skill => skill.name).sort(), nodes.map(node => node.slug).sort());
   assert.ok(trial.catalog.every(s => s.name && s.description && s.path.endsWith('SKILL.md')));
   assert.equal(trial.expected, undefined);
   assert.equal(trial.catalog[0].body, undefined);

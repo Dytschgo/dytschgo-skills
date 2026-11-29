@@ -1,5 +1,5 @@
 {
-  "sourceHash": "558c6decf349e1d52c2242e8530139dcd2ab034c66fe2e7e7fb018afae438b21",
+  "sourceHash": "eb2f4f207d8c5818ec3d06d9c28f83eeb7e02d5a0d3f92206f187606a8648747",
   "nodes": [
     {
       "id": "triage",
@@ -27,6 +27,15 @@
       "output": "A destination, dependency map, and resolved decisions.",
       "stop": "Charting does not build the product. Stop when the route is clear unless the map explicitly includes execution.",
       "desc": "Chart an effort too big for one session as a map of decision tickets, then resolve one per session. Use when the user says 'map this out' or 'where do we even start'. Does not build."
+    },
+    {
+      "id": "hill-climb",
+      "slug": "dytschgo-hill-climb",
+      "cat": "DEFINE",
+      "output": "An evidence-based baseline, weighted scorecard, ambitious roadmap, and repeatable improvement protocol.",
+      "stop": "Deliver the strategy for review. Begin production changes only with a reviewed baseline, scoring model, and plan plus authorization to implement.",
+      "name": "Delusional Hill Climb",
+      "desc": "Design a product-wide hill climb with an evidence-based baseline, a weighted score, and an ambitious improvement roadmap. Use for a self-scoring product and engineering strategy or to run its reviewed improvement loop."
     },
     {
       "id": "plana",
