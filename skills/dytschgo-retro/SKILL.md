@@ -19,17 +19,17 @@ Done when every claim, chart series, caveat, and source link traces to supplied 
 
 ## 2. Build from the Runtrace shell
 
-Read [presentation and delivery](references/presentation.md) and start from [the Runtrace shell](assets/runtrace-shell.html). Copy its `<style>`, Geist font links, standalone/T3 background detection, and `RT` helpers verbatim; replace only the demo markup and data.
+Read [presentation and delivery](references/presentation.md) and start from [the Runtrace shell](assets/runtrace-shell.html). Copy its `<style>`, font links, standalone/T3 background check, and `RT` helpers verbatim; replace only demo markup and data.
 
-- **Style:** near-black `#100C08` standalone (transparent `html, body` inline in T3), 1 px hairline dividers with zero boxed cards, Geist sans body + tabular numbers, snow→amber→ember hero figure, computed lead under `h1`, `.stats` bar pairs, `.panel-head` title + one-line hint.
-- **Palette:** `#F3F4F5` snow, `#DBE0E1` mist, `#FF9408` amber (after/better), `#CA3F16` ember (strokes/bars), `#95122C` crimson (before/worse), `#100C08` coal; crimson→ember→amber gradients. Use `--c-ember-ink` (`#F27447`) and `--c-reg-ink` (`#E8687E`) for small text (≥ 4.5:1).
-- **Charts & controls:** plain inline SVG via `RT.trace`, `RT.multiples`, `RT.dumbbell`, `RT.inlineBar`, `RT.hatch`, `RT.tooltip`, `RT.stats`, `RT.tabs`, and `RT.flow` — zero chart libraries. Use log axes across orders of magnitude, mark regressions with a crimson ring + label, add hover tooltips to marks/rows, and set numeric `aria-label` on every chart SVG.
-- **Honesty:** hatched grey (`--hatch` / `RT.hatch`) strictly means "not measured" with `.hatch-swatch` in `.foot`; lower bounds read `≥` (or `≤` on normalized shares); caveats, sample labels, and sources go in `.foot`.
+- **Style:** `#100C08` coal standalone (transparent `html, body` in T3), 1 px hairlines with zero boxed cards, Geist sans + tabular numbers, snow→amber→ember hero, computed lead under `h1`, `.stats` bar pairs, `.panel-head` title + one-line hint.
+- **Palette:** `#F3F4F5` snow, `#DBE0E1` mist, `#FF9408` amber (after/better), `#CA3F16` ember (strokes/bars), `#95122C` crimson (before/worse), `#100C08` coal; crimson→ember→amber gradients; `--c-ember-ink` (`#F27447`) and `--c-reg-ink` (`#E8687E`) for small text (≥ 4.5:1).
+- **Charts & controls:** plain inline SVG via `RT` (`trace`, `multiples`, `dumbbell`, `inlineBar`, `hatch`, `tooltip`, `stats`, `tabs`, `flow`) — zero chart libraries. Use log axes across orders of magnitude, crimson ring + label for regressions, hover tooltips on marks/rows, and numeric `aria-label` on every chart SVG.
+- **Honesty:** hatched grey strictly means "not measured" (with `.hatch-swatch` in `.foot`); lower bounds read `≥` (`≤` on normalized shares); caveats, sample labels, and sources go in `.foot`.
 
 Done when zero boxed cards exist, all charts are plain inline SVG, and every unmeasured or bounded value follows the honesty rules.
 
 ## 3. Verify and deliver
 
-Inspect desktop (`1144 px`/chat) and narrow (`390 px`) renders: zero console errors, zero overflow, zero SVG label collisions/clipping, axe-clean ≥ 4.5:1 contrast, numeric `aria-label` on every chart SVG, working tooltips, keyboard focus, `prefers-reduced-motion` finished state, and T3-transparent + `#100C08` standalone modes.
+Check desktop (`1144 px`) and narrow (`390 px`) renders: zero console errors, overflow, or SVG collisions/clipping; axe-clean ≥ 4.5:1 contrast; numeric `aria-label` on every chart SVG; working tooltips; keyboard focus; `prefers-reduced-motion` finished state; T3-transparent and `#100C08` standalone modes.
 
-Save the standalone HTML, render inline (`html_preview`, then `html_render`) when supported, report any unrun check honestly, and close concisely. Leave reviewed code untouched.
+Save standalone HTML, render inline (`html_preview`, then `html_render`) when supported, state any unrun check, and leave reviewed code untouched.
