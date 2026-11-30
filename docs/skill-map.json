@@ -1,5 +1,5 @@
 {
-  "sourceHash": "00ef08b574f03da16a743456a8d4785e8d9503ba38751218802bbcd8f318d3ec",
+  "sourceHash": "b847b5ff650ab344c622e6c120c66ff87606a5c8c4603174a17e2860e4b7a681",
   "nodes": [
     {
       "id": "triage",
@@ -35,7 +35,7 @@
       "output": "An evidence-based baseline, weighted scorecard, ambitious roadmap, and repeatable improvement protocol.",
       "stop": "Deliver the strategy for review. Begin production changes only with a reviewed baseline, scoring model, and plan plus authorization to implement.",
       "name": "Delusional Hill Climb",
-      "desc": "Design a product-wide hill climb with an evidence-based baseline, a weighted score, and an ambitious improvement roadmap. Use for a self-scoring product and engineering strategy or to run its reviewed improvement loop."
+      "desc": "Design a product-wide hill climb with an evidence-based baseline, weighted scorecard, mandatory testing and performance tracks, and an ambitious improvement roadmap. Use for a self-scoring product and engineering strategy or to run its relentless reviewed improvement loop."
     },
     {
       "id": "plana",
@@ -541,6 +541,16 @@
       "line": 54,
       "column": 66,
       "when": "- Implementation, cleanup, or a fix against a now-clear outcome: Dytschgo Engineering."
+    },
+    {
+      "from": "hill-climb",
+      "to": "orchestrator",
+      "kind": "reference",
+      "file": "skills/dytschgo-hill-climb/references/execution.md",
+      "targetFile": "skills/dytschgo-coordinate/references/routing.md",
+      "line": 11,
+      "column": 286,
+      "when": "Orchestrate in parallel. On substantial multi-track climbs, act as coordinator rather than writing every slice serially. Fan out non-conflicting tracks or candidates to parallel subagents in isolated worktrees—routing UI/design, systems/backend/performance, and bounded checks per coordinate routing when available. Review every returned diff before merging, run integrated suites, and take score-bearing measurements yourself on a quiet host. If a worker stalls or hits a provider refusal or content filter, preserve any uncommitted diff, record the blocker, and reroute that slice to another authorized specialist or handle it directly without halting independent tracks."
     },
     {
       "from": "retro",
