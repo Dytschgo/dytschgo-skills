@@ -1,5 +1,5 @@
 {
-  "sourceHash": "4d864dd00e18f8705347a5ab83290ceacbc5fadd0961e2afea873486e7e006b6",
+  "sourceHash": "3ac945e0cb136df29e2972aa73cd33e3293175f240969c79dd07117f16781ed2",
   "nodes": [
     {
       "id": "triage",
@@ -559,8 +559,8 @@
       "file": "skills/dytschgo-retro/SKILL.md",
       "targetFile": "skills/dytschgo-review/SKILL.md",
       "line": 16,
-      "column": 62,
-      "when": "For a requested code review that has not been performed, use Dytschgo Review for the technical assessment, then present its actual findings. Existing qualifying review evidence can be presented without repeating the review. For product UI implementation rather than a report, use Dytschgo Design."
+      "column": 31,
+      "when": "For an unrun code review, run Dytschgo Review first and present its findings. For product UI rather than a report, use Dytschgo Design. For substantial audits, adapt the audit template inside the Runtrace shell."
     },
     {
       "from": "retro",
@@ -569,8 +569,8 @@
       "file": "skills/dytschgo-retro/SKILL.md",
       "targetFile": "skills/dytschgo-design/SKILL.md",
       "line": 16,
-      "column": 312,
-      "when": "For a requested code review that has not been performed, use Dytschgo Review for the technical assessment, then present its actual findings. Existing qualifying review evidence can be presented without repeating the review. For product UI implementation rather than a report, use Dytschgo Design."
+      "column": 151,
+      "when": "For an unrun code review, run Dytschgo Review first and present its findings. For product UI rather than a report, use Dytschgo Design. For substantial audits, adapt the audit template inside the Runtrace shell."
     },
     {
       "from": "review",
