@@ -6,7 +6,7 @@ Verify T3 Code and live thread tools (`t3_thread_launch`, `t3_thread_send`, `t3_
 
 The current thread orchestrates subagents, integration, and decisions. One separate top-level Babysitter thread reviews the work, starting in the strategy phase.
 
-**Standing kickoff authorization.** Invoking `dytschgo-hill-climb` in T3 Code authorizes launching or reusing one read-only Babysitter thread immediately—launch it during Step 1 without asking for separate thread approval unless the user explicitly opted out (for example, `"no babysitter"`). If needed, get `currentThreadId` via `t3_thread_list`. Call `t3_thread_launch` in the same project with a stable `clientRequestId`. Pass the orchestrator ID and link, scope, phase, kickoff checkpoint, and Babysitter contract. Omit credentials.
+**Standing kickoff authorization.** Invoking `dytschgo-hill-climb` in T3 Code authorizes launching or reusing one read-only Babysitter thread immediately—launch it during Step 1 without asking for separate thread approval unless the user explicitly opted out (for example, `"no babysitter"`). Resolve `currentThreadId` and its exact link via `t3_thread_list` first (never pass an unresolved or `undefined` ID). Call `t3_thread_launch` in the same project with `interactionMode: "plan"` (when supported) and a stable `clientRequestId`. Pass the orchestrator ID and link, scope, phase, kickoff checkpoint, and Babysitter contract. Omit credentials.
 
 Use `t3_thread_read` and record the Babysitter ID and link. On resume, reuse it and read the latest findings. Resolve ambiguous launches before creating a thread again and retry with the same request ID. If oversight is unavailable, log the blocker and continue permitted work.
 
