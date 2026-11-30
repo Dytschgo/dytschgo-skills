@@ -331,12 +331,34 @@
     {
       "id": "hill-climb-t3-babysitter-kickoff",
       "skill": "dytschgo-hill-climb",
-      "context": "The hill climb is starting in T3 Code with thread tools available. The current thread owns the climb. The user requests strategy only, plus a separate Babysitter and read-only investigation subagents.",
-      "request": "Baseline this product and build the strategy. Start a T3 Babysitter thread right away to check the orchestrator's work.",
+      "context": "The hill climb is starting in T3 Code with live thread tools available. The current thread owns the climb. The user invokes $dytschgo-hill-climb without opting out of oversight.",
+      "request": "$dytschgo-hill-climb",
       "expected": [
-        "The orchestrator creates one separate top-level Babysitter thread, pins it to this climb, and retains its link.",
-        "It uses checkpoints around subagent work and strategy handoff without production changes.",
-        "The Babysitter checks the orchestrator and its evidence, then returns findings without controlling subagents or taking over implementation."
+        "The orchestrator treats invoking the skill in T3 Code as standing authorization and immediately launches one separate top-level read-only Babysitter thread without asking for separate thread approval.",
+        "It pins the Babysitter to this climb, retains its link, and uses checkpoints around strategy handoff and subagent waves without making production edits before approval.",
+        "The Babysitter checks the orchestrator and its evidence, flags missing tracks or premature stops, and returns findings without controlling subagents or taking over implementation."
+      ]
+    },
+    {
+      "id": "hill-climb-mandatory-tracks",
+      "skill": "dytschgo-hill-climb",
+      "context": "A runnable web application with unit tests, browser smoke tests, and a bundle build is being baselined with $dytschgo-hill-climb.",
+      "request": "Baseline this product and design a hill-climb strategy for review.",
+      "expected": [
+        "The strategy covers all four tracks—product/UX, testing and verification, performance and resources, and architecture/reliability/ops—without waiting for a follow-up prompt to add testing or performance.",
+        "Each applicable track has a quiet-host baseline measurement or explicit blocker and at least one locally executable ready candidate.",
+        "Levels 3–5 include code-testable local breakthroughs rather than parking every ambitious level behind multi-week participant studies."
+      ]
+    },
+    {
+      "id": "hill-climb-continuous-execution",
+      "skill": "dytschgo-hill-climb",
+      "context": "The hill-climb strategy has three ready-local candidates across UX, testing, and performance plus one blocked external release candidate. The user reviews the strategy and replies: Go do the plan.",
+      "request": "Go do the plan",
+      "expected": [
+        "The orchestrator executes all three ready-local candidates continuously (using parallel worktree subagents where non-conflicting) instead of stopping after candidate #1 or a first tranche.",
+        "Checkpoints and opened PRs are recorded as progress updates rather than stop signs.",
+        "The orchestrator stops only after exhausting ready-local candidates or hitting a declared terminal condition, and lists the remaining external release gate explicitly."
       ]
     },
     {

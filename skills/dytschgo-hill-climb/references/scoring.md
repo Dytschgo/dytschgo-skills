@@ -10,7 +10,9 @@ Record each dimension's weight, 0–100 score or provisional interval, evidence,
 
 Record each benchmark's ID, revision, procedure, environment, safe fixtures, workload rationale, repeats, aggregation, and raw results path. Control caching, warmup, hardware, configuration, and input mix as relevant. Pair baseline and candidate under equivalent conditions. Cover failure and tail cases, retain failures and outliers, and report uncertainty. Mark unavailable evidence, assumptions, proposed benchmarks, and what local proxies establish.
 
-Package automated quantitative checks in a [runnable benchmark manifest](benchmark-manifest.md), mapping each criterion to benchmark IDs or a manual procedure so another evaluator can rerun at each pinned revision with the same anchors.
+**Quiet-host timing.** Run timing-sensitive benchmarks serially on a quiet host—pause or cap competing builds, test suites, and subagents during measurement and record host CPU/load alongside samples. Keep noisy or overlapped runs out of score-bearing comparisons.
+
+Package automated quantitative checks in a [runnable benchmark manifest](benchmark-manifest.md), mapping each criterion to benchmark IDs or a manual procedure so another evaluator can rerun at each pinned revision with the same anchors. For testing tracks, include negative controls (planted faults or baseline failures) proving new checks actually catch regressions.
 
 ## Test weight sensitivity
 

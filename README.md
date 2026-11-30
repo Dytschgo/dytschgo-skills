@@ -69,7 +69,7 @@ improvement options and decisions I need to make.
 
 Design, Verify Setup and Coordinate include a shared audit guide for substantial reviews. It tracks coverage and challenges important findings. Retro includes a matching report template. These tools do not turn small edits into audits or start an agent team automatically.
 
-For a product-wide hill climb, start with `$dytschgo-hill-climb`. In T3 Code, ask it to start a Babysitter thread to check the orchestrator's progress at milestones.
+For a product-wide hill climb, start with `$dytschgo-hill-climb`. In T3 Code, invoking it launches one read-only Babysitter thread at kickoff to check coverage, evidence, and premature stops (say `no babysitter` to opt out).
 
 No application dependency or import is needed. Skills are instructions your agent loads when relevant. They use the tools and permissions your agent already has.
 
