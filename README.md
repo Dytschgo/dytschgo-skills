@@ -1,6 +1,6 @@
 # Dytschgo Skills
 
-21 reusable workflows for coding agents: plan a feature, build an interface, fix a bug, review a change, or explain the result.
+22 reusable workflows for coding agents: plan a feature, build an interface, fix a bug, review a change, or explain the result.
 
 Install the whole collection or choose the skills you need. They work with agents that support [Agent Skills](https://agentskills.io), including Codex, Claude Code, Cursor, and Gemini CLI.
 
@@ -8,7 +8,7 @@ Install the whole collection or choose the skills you need. They work with agent
 
 You need [Node.js 22.20+](https://nodejs.org/) and a compatible coding agent. Run these commands in your terminal.
 
-**Install all 21 skills:**
+**Install all 22 skills:**
 
 ```sh
 npx skills add Dytschgo/dytschgo-skills --skill '*' -g
@@ -117,6 +117,7 @@ All names start with `dytschgo-`.
 | [wayfinder](skills/dytschgo-wayfinder/SKILL.md) | map this out | Mapping decisions across a large, multi-session effort. |
 | [handoff](skills/dytschgo-handoff/SKILL.md) | hand this off · new thread | Moving work to a fresh agent without losing decisions. |
 | [agent-docs](skills/dytschgo-agent-docs/SKILL.md) | write a skill · fix our AGENTS.md | Writing skills, AGENTS.md, and other agent instructions. |
+| [context-audit](skills/dytschgo-context-audit/SKILL.md) | audit agent context · run an instruction ablation | Replacing agent-facing prose with checks and measuring which guidance earns its place. |
 
 A small, clear edit can stay direct. You do not need a planning session or an agent team for every task.
 

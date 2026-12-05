@@ -1,5 +1,5 @@
 {
-  "sourceHash": "3ac945e0cb136df29e2972aa73cd33e3293175f240969c79dd07117f16781ed2",
+  "sourceHash": "1d8efa630c6fb818199d405e21ca164ffd4ff6606af9058c484e7593a25e361d",
   "nodes": [
     {
       "id": "triage",
@@ -117,6 +117,15 @@
       "output": "Separate standards/spec findings on the requested branch, PR, or WIP, with its actual source scope and review independence recorded.",
       "stop": "Pin the requested target first. Skip and disclose an unavailable spec axis; read-only findings do not authorize merge or edits.",
       "desc": "Review a branch, PR, or uncommitted work on separate standards and spec axes. Use when the user says 'review this', 'check my PR', 'review loop', or before merge. Read-only unless fixes are requested."
+    },
+    {
+      "id": "context-audit",
+      "slug": "dytschgo-context-audit",
+      "cat": "PROVE",
+      "output": "A claim inventory, executable checks, and a blinded pruning scorecard.",
+      "stop": "Apply the registered rule within the measured task scope. Leave unmeasured judgment calls open.",
+      "name": "Audit agent context",
+      "desc": "Audit agent-facing repository text, move enforceable claims into checks, and use blinded ablation to decide which instructions earn their context."
     },
     {
       "id": "writing",

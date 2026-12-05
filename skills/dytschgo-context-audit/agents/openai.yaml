@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dytschgo Context Audit"
+  short_description: "Enforce and evaluate repository agent guidance"
+  default_prompt: "Use $dytschgo-context-audit to inventory this repository's agent-facing text, enforce what code can check, and run a blinded replay before pruning the remaining guidance."

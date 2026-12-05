@@ -104,6 +104,13 @@
       "stop": "Pin the requested target first. Skip and disclose an unavailable spec axis; read-only findings do not authorize merge or edits."
     },
     {
+      "id": "context-audit",
+      "slug": "dytschgo-context-audit",
+      "cat": "PROVE",
+      "output": "A claim inventory, executable checks, and a blinded pruning scorecard.",
+      "stop": "Apply the registered rule within the measured task scope. Leave unmeasured judgment calls open."
+    },
+    {
       "id": "writing",
       "name": "Writing for Agents",
       "slug": "dytschgo-agent-docs",
